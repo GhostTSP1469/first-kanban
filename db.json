@@ -1,0 +1,29 @@
+{
+  "columns": [
+    {
+      "id": "col-1",
+      "title": "To Do",
+      "cards": [
+        {
+          "id": "card-1796906123733",
+          "title": "опрр",
+          "description": "ллл",
+          "tags": [
+            "ллдлд"
+          ],
+          "dueDate": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "col-2",
+      "title": "In Progress",
+      "cards": []
+    },
+    {
+      "id": "col-3",
+      "title": "Done",
+      "cards": []
+    }
+  ]
+}

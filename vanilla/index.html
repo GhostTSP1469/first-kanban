@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Kanban</h1>
+    <input id="search" placeholder="Поиск" aria-label="Поиск">
+    <select id="tag-filter" aria-label="Фильтр по тегу">
+      <option value="">Все теги</option>
+    </select>
+    <form id="add-column" class="add-column">
+      <input id="column-title" placeholder="Новая колонка" aria-label="Название колонки" required>
+      <button>Добавить</button>
+    </form>
+  </header>
+
+  <main id="board" class="board"></main>
+
+  <dialog id="card-dialog">
+    <form id="card-form" method="dialog" class="dialog-form">
+      <h2 id="card-dialog-title">Новая карточка</h2>
+      <input name="title" maxlength="100" required placeholder="Заголовок">
+      <textarea name="description" placeholder="Описание"></textarea>
+      <input name="tags" placeholder="Теги через запятую">
+      <input name="dueDate" type="date">
+      <div class="actions">
+        <button type="button" class="secondary" data-close>Отмена</button>
+        <button>Сохранить</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="column-dialog">
+    <form id="column-form" method="dialog" class="dialog-form">
+      <h2>Переименовать колонку</h2>
+      <input name="title" required placeholder="Название">
+      <div class="actions">
+        <button type="button" class="secondary" data-close>Отмена</button>
+        <button>Сохранить</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="confirm-dialog">
+    <div class="dialog-form">
+      <h2>Удалить колонку?</h2>
+      <p id="confirm-text"></p>
+      <div class="actions">
+        <button type="button" class="secondary" data-close>Отмена</button>
+        <button type="button" class="danger" id="confirm-yes">Удалить</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
